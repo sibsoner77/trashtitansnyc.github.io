@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trashtitansnyc.com/sitemap.xml
