@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://trashtitansnyc.com/sitemap.xml
+Sitemap: https://samedayjunkremovalnyc.com/sitemap.xml
